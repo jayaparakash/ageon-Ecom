@@ -112,14 +112,19 @@
       return;
     }
     try {
-      const res = await fetch(`${AEGON_API_BASE}/products/${id}`);
-      if (!res.ok) throw new Error('Product not found');
+      // The deployed API has no /products/:id route, so fetch the full
+      // catalog and find() the one we want client-side — works the same
+      // way against the local dev API too.
+      const res = await fetch(`${AEGON_API_BASE}/products?limit=100`);
+      if (!res.ok) throw new Error(`API returned ${res.status}`);
       const data = await res.json();
-      renderProduct(data.product);
+      const product = data.products.find((p) => p.id === id);
+      if (!product) throw new Error(`No product with id ${id}`);
+      renderProduct(product);
     } catch (err) {
       titleEl.textContent = 'Product not found';
       document.getElementById('pdp-description').textContent =
-        `Couldn't load this product (is the AEGON API running on port 4000?). ${err.message}`;
+        `Couldn't load this product. ${err.message}`;
     }
   }
 

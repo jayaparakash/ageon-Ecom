@@ -200,26 +200,43 @@
     if (categoryHeading) categoryHeading.textContent = CATEGORY_LABELS[state.category] || 'All Products';
   }
 
+  // Guards against out-of-order responses: serverless cold starts mean an
+  // earlier request (e.g. a stale search) can resolve *after* a newer one
+  // (e.g. the category filter that followed it), and would otherwise
+  // clobber the grid with stale results. Only the response matching the
+  // most-recently-issued request is ever applied.
+  let requestToken = 0;
+
   async function fetchAndRender() {
+    const myToken = ++requestToken;
     grid.setAttribute('aria-busy', 'true');
     const url = new URL(`${AEGON_API_BASE}/products`);
+    // The deployed API paginates at 20 items/page by default — ask for
+    // the whole 70-item catalog in one go (harmless against the local
+    // dev API too, which doesn't paginate and just ignores this).
+    url.searchParams.set('limit', '100');
     if (state.category !== 'all') url.searchParams.set('category', state.category);
     if (state.search) url.searchParams.set('search', state.search);
     if (state.sort) url.searchParams.set('sort', state.sort);
 
     try {
       const res = await fetch(url);
+      if (myToken !== requestToken) return; // a newer request has since been issued — drop this one
       if (!res.ok) throw new Error(`API returned ${res.status}`);
       const data = await res.json();
+      if (myToken !== requestToken) return;
       render(data.products);
     } catch (err) {
+      if (myToken !== requestToken) return;
       grid.innerHTML = `<p class="text-muted" style="grid-column:1/-1; text-align:center; padding:var(--space-2xl) 0;">
-        Couldn't reach the AEGON API (is <code>node server.js</code> running on port 4000?).<br />${err.message}
+        Couldn't reach the AEGON API.<br />${err.message}
       </p>`;
     } finally {
-      grid.removeAttribute('aria-busy');
-      updateChipStyles();
-      updateHeading();
+      if (myToken === requestToken) {
+        grid.removeAttribute('aria-busy');
+        updateChipStyles();
+        updateHeading();
+      }
     }
   }
 

@@ -103,11 +103,11 @@
 
   async function init() {
     try {
-      const res = await fetch(`${AEGON_API_BASE}/products`);
+      const res = await fetch(`${AEGON_API_BASE}/products?limit=100`);
       const data = await res.json();
       products = data.products;
     } catch (err) {
-      itemsList.innerHTML = `<p class="text-muted">Couldn't reach the AEGON API (is <code>node server.js</code> running on port 4000?). ${err.message}</p>`;
+      itemsList.innerHTML = `<p class="text-muted">Couldn't reach the AEGON API. ${err.message}</p>`;
     }
     render();
   }
