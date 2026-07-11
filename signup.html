@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ================= META / SEO ================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account | AEGON</title>
+  <meta name="description" content="Create your free AEGON account to start ordering fresh groceries delivered in minutes." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#0f8f63" />
+  <link rel="canonical" href="signup.html" />
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a id="top"></a>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ================= ICON SPRITE ================= -->
+  <svg aria-hidden="true" style="position:absolute; width:0; height:0; overflow:hidden;">
+    <defs>
+      <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M4 20c8-1 14-7 15-15C11 5 5 11 4 20Z"/></symbol>
+      <symbol id="icon-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 6l8 7 8-7"/></symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+      <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4.5 5-6 8-6s6.5 1.5 8 6"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.5 4-2 2a13 13 0 0 0 6.5 6.5l2-2 4 1.5v3a2 2 0 0 1-2.2 2C10.6 20.5 3.5 13.4 4 5.2A2 2 0 0 1 6 3Z"/></symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="icon-google" viewBox="0 0 24 24"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.4Z"/><path d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1a5.9 5.9 0 0 1-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Z"/><path d="M6.4 14a6 6 0 0 1 0-4v-2.6H3.1a10 10 0 0 0 0 9.2Z"/><path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.8-2.8A10 10 0 0 0 3.1 7.4l3.3 2.6A5.9 5.9 0 0 1 12 6Z"/></symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M14 9h3V5h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4v-2c0-.6.4-1 1-1Z"/></symbol>
+      <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M21 5.5c-.8.4-1.6.6-2.5.8a4.3 4.3 0 0 0-7.3 3.9A12.2 12.2 0 0 1 2.5 4.9a4.3 4.3 0 0 0 1.3 5.7c-.7 0-1.4-.2-2-.5v.1a4.3 4.3 0 0 0 3.4 4.2c-.6.2-1.3.2-2 .1a4.3 4.3 0 0 0 4 3A8.6 8.6 0 0 1 1 19.5 12.2 12.2 0 0 0 7.6 21.5c7.9 0 12.3-6.6 12.3-12.3v-.6c.8-.6 1.6-1.4 2.1-2.3Z"/></symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></symbol>
+      <symbol id="icon-youtube" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l6 3-6 3Z"/></symbol>
+      <symbol id="icon-location" viewBox="0 0 24 24"><path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+      <symbol id="icon-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2 3h2l2.6 12.6a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 8H6"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <input type="checkbox" id="nav-toggle" class="navbar__toggle-input" aria-hidden="true" />
+    <div class="container navbar">
+      <a href="index.html" class="navbar__brand" aria-label="AEGON home">
+        <span class="navbar__brand-mark" aria-hidden="true">
+          <svg class="icon" width="22" height="22"><use href="#icon-leaf"></use></svg>
+        </span>
+        <span class="navbar__brand-name">AEGON</span>
+      </a>
+      <nav class="navbar__menu" aria-label="Primary">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="about.html" class="navbar__link">About</a>
+
+        <div class="mega-menu">
+          <a href="products.html" class="navbar__link" aria-haspopup="true">
+            Categories
+            <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+          </a>
+          <div class="mega-menu__panel">
+            <div class="mega-menu__col">
+              <h6>Fresh Produce</h6>
+              <ul>
+                <li><a href="products.html#vegetables">Vegetables</a></li>
+                <li><a href="products.html#fruits">Fruits</a></li>
+                <li><a href="products.html#groceries">Groceries</a></li>
+              </ul>
+            </div>
+            <div class="mega-menu__col">
+              <h6>Dairy &amp; Bakery</h6>
+              <ul>
+                <li><a href="products.html#dairy">Dairy</a></li>
+                <li><a href="products.html#bakery">Bakery</a></li>
+                <li><a href="products.html#frozen-foods">Frozen Foods</a></li>
+              </ul>
+            </div>
+            <div class="mega-menu__col">
+              <h6>Snacks &amp; More</h6>
+              <ul>
+                <li><a href="products.html#snacks">Snacks</a></li>
+                <li><a href="products.html#beverages">Beverages</a></li>
+                <li><a href="products.html#personal-care">Personal Care</a></li>
+                <li><a href="products.html#household">Household</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <a href="products.html" class="navbar__link">Products</a>
+        <a href="offer.html" class="navbar__link">Offers</a>
+        <a href="cart.html" class="navbar__link">Cart <span class="badge badge--gradient" style="padding:0.1em 0.55em; font-size:10px; margin-left:4px; vertical-align:2px;"><span data-cart-count>0</span></span></a>
+      </nav>
+      <div class="navbar__actions">
+        <div class="navbar__user-menu">
+          <button type="button" class="navbar__icon-btn" aria-label="Account menu" aria-haspopup="true">
+            <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-user"></use></svg>
+          </button>
+          <div class="navbar__user-menu-panel" data-account-panel>
+            <a href="login.html">
+              <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-user"></use></svg>
+              Login
+            </a>
+            <a href="signup.html">
+              <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-user"></use></svg>
+              Sign Up
+            </a>
+          </div>
+        </div>
+      </div>
+      <label for="nav-toggle" class="navbar__toggle" aria-label="Toggle menu">
+        <svg class="icon icon-menu" width="22" height="22" aria-hidden="true"><use href="#icon-menu"></use></svg>
+        <svg class="icon icon-close" width="22" height="22" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </label>
+    </div>
+    <nav class="navbar__mobile-panel container" aria-label="Mobile primary">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="about.html" class="navbar__link">About</a>
+      <a href="products.html#vegetables" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Vegetables</a>
+      <a href="products.html#fruits" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Fruits</a>
+      <a href="products.html#groceries" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Groceries</a>
+      <a href="products.html#dairy" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Dairy</a>
+      <a href="products.html#bakery" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Bakery</a>
+      <a href="products.html#snacks" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Snacks</a>
+      <a href="products.html#beverages" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Beverages</a>
+      <a href="products.html#frozen-foods" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Frozen Foods</a>
+      <a href="products.html#personal-care" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Personal Care</a>
+      <a href="products.html#household" class="navbar__link" style="padding-left:var(--space-sm); font-size:var(--fs-sm); color:var(--text-muted);">Household</a>
+      <a href="products.html" class="navbar__link">Products</a>
+      <a href="offer.html" class="navbar__link">Offers</a>
+      <a href="cart.html" class="navbar__link">Cart <span class="badge badge--gradient" style="padding:0.1em 0.55em; font-size:10px; margin-left:4px; vertical-align:2px;"><span data-cart-count>0</span></span></a>
+      <div class="navbar__mobile-actions">
+        <a href="login.html" class="btn btn--secondary btn--sm btn--block">Login</a>
+        <a href="signup.html" class="btn btn--primary btn--sm btn--block">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="auth-page">
+      <div class="floating-shapes" aria-hidden="true">
+        <span class="anim-float-slow" style="width:160px; height:160px; top:6%; right:8%; background:var(--gradient-secondary); opacity:0.28;"></span>
+        <span class="anim-float" style="width:100px; height:100px; bottom:10%; left:6%; background:var(--gradient-primary); opacity:0.3; animation-delay:1.2s;"></span>
+        <span class="anim-float-slow" style="width:130px; height:130px; top:40%; right:22%; background:var(--gradient-accent); opacity:0.2; animation-delay:2.4s;"></span>
+      </div>
+
+      <div class="auth-card glass">
+        <div class="text-center" style="margin-bottom:var(--space-lg);">
+          <span class="navbar__brand-mark" aria-hidden="true" style="margin-inline:auto;">
+            <svg class="icon" width="22" height="22" style="color:var(--color-white);"><use href="#icon-leaf"></use></svg>
+          </span>
+          <h1 style="margin-top:var(--space-sm); font-size:var(--fs-2xl);">Create Your Account</h1>
+          <p class="text-muted">Join AEGON and get fresh groceries delivered in minutes.</p>
+        </div>
+
+        <form action="#" method="post" novalidate id="signup-form">
+          <p id="signup-error" role="alert" style="display:none; margin-bottom:var(--space-md); padding:var(--space-2xs) var(--space-sm); border-radius:var(--radius-sm); background:var(--color-danger-light); color:var(--color-danger); font-size:var(--fs-sm);"></p>
+          <div class="form-field" style="margin-bottom:var(--space-md);">
+            <input type="text" id="signup-name" class="form-field__input" placeholder=" " required />
+            <label for="signup-name" class="form-field__label">Full Name</label>
+            <svg class="icon form-field__icon" aria-hidden="true"><use href="#icon-user"></use></svg>
+          </div>
+
+          <div class="form-field" style="margin-bottom:var(--space-md);">
+            <input type="email" id="signup-email" class="form-field__input" placeholder=" " required />
+            <label for="signup-email" class="form-field__label">Email Address</label>
+            <svg class="icon form-field__icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+          </div>
+
+          <div class="form-field" style="margin-bottom:var(--space-md);">
+            <input type="tel" id="signup-phone" class="form-field__input" placeholder=" " required />
+            <label for="signup-phone" class="form-field__label">Phone Number</label>
+            <svg class="icon form-field__icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+          </div>
+
+          <div class="form-field" style="margin-bottom:var(--space-2xs);">
+            <input type="password" id="signup-password" class="form-field__input" placeholder=" " required />
+            <label for="signup-password" class="form-field__label">Password</label>
+            <svg class="icon form-field__icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+          </div>
+          <div class="strength-meter strength-meter--medium" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <p class="form-field__hint" style="margin-bottom:var(--space-md);">Use 8+ characters with a mix of letters, numbers &amp; symbols.</p>
+
+          <div class="form-field" style="margin-bottom:var(--space-md);">
+            <input type="password" id="signup-confirm" class="form-field__input" placeholder=" " required />
+            <label for="signup-confirm" class="form-field__label">Confirm Password</label>
+            <svg class="icon form-field__icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+          </div>
+
+          <label class="checkbox-field" style="margin-bottom:var(--space-md);">
+            <input type="checkbox" id="signup-terms" required />
+            I agree to the <a href="#" style="color:var(--color-primary-dark); font-weight:var(--fw-semibold);">Terms of Service</a>&nbsp;and&nbsp;<a href="#" style="color:var(--color-primary-dark); font-weight:var(--fw-semibold);">Privacy Policy</a>
+          </label>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block">
+            Register
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+          </button>
+
+          <div class="flex-center" style="margin-block:var(--space-md); gap:var(--space-2xs); color:var(--text-muted); font-size:var(--fs-xs);">
+            <span style="flex:1; height:1px; background:var(--border-color);"></span>
+            OR
+            <span style="flex:1; height:1px; background:var(--border-color);"></span>
+          </div>
+
+          <div class="social-login">
+            <button type="button" class="btn btn--secondary btn--block">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-google"></use></svg>
+              Sign up with Google
+            </button>
+          </div>
+        </form>
+
+        <p class="text-center text-muted" style="margin-top:var(--space-lg); font-size:var(--fs-sm);">
+          Already have an account?
+          <a href="login.html" style="font-weight:var(--fw-bold); color:var(--color-primary-dark);">Login</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="navbar__brand" style="color:var(--color-white); margin-bottom: var(--space-sm); display:inline-flex;">
+          <span class="navbar__brand-mark" aria-hidden="true">
+            <svg class="icon" width="20" height="20"><use href="#icon-leaf"></use></svg>
+          </span>
+          <span>AEGON</span>
+        </a>
+        <p>Fresh groceries delivered in minutes. Quality you can trust, speed you can count on.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="AEGON on Facebook"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-facebook"></use></svg></a>
+          <a href="#" aria-label="AEGON on Twitter"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-twitter"></use></svg></a>
+          <a href="#" aria-label="AEGON on Instagram"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+          <a href="#" aria-label="AEGON on YouTube"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-youtube"></use></svg></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="offer.html">Today's Offers</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="login.html">Login / Sign Up</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Categories">
+        <h6>Categories</h6>
+        <ul>
+          <li><a href="products.html#vegetables">Vegetables</a></li>
+          <li><a href="products.html#fruits">Fruits</a></li>
+          <li><a href="products.html#dairy">Dairy</a></li>
+          <li><a href="products.html#snacks">Snacks &amp; Beverages</a></li>
+          <li><a href="products.html#personal-care">Personal Care</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h6>Contact Us</h6>
+        <address style="font-style:normal; display:flex; flex-direction:column; gap:var(--space-2xs);">
+          <div class="footer-contact-item">
+            <svg class="icon" aria-hidden="true"><use href="#icon-location"></use></svg>
+            <span>4th Block, Koramangala, Bengaluru, India 560034</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            <a href="tel:+911800123456">+91 1800-123-456</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+            <a href="mailto:support@aegon.com">support@aegon.com</a>
+          </div>
+        </address>
+      </div>
+
+      <div class="footer-col">
+        <h6>Newsletter</h6>
+        <p>Get fresh deals in your inbox every week.</p>
+        <form action="#" method="get" style="margin-top:var(--space-sm); display:flex; flex-direction:column; gap:var(--space-2xs);">
+          <label for="footer-email" class="sr-only">Email address</label>
+          <input type="email" id="footer-email" name="email" placeholder="you@example.com" style="padding:0.7rem var(--space-sm); border-radius:var(--radius-md); background:hsla(0,0%,100%,0.08); border:1px solid hsla(0,0%,100%,0.2); color:var(--color-white);" required />
+          <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="payment-icons" aria-label="Accepted payment methods">
+        <span>Visa</span><span>Mastercard</span><span>UPI</span><span>PayPal</span><span>Apple Pay</span>
+      </div>
+      <nav aria-label="Legal">
+        <a href="about.html">About</a> &nbsp;&middot;&nbsp;
+        <a href="products.html">Products</a> &nbsp;&middot;&nbsp;
+        <a href="offer.html">Offers</a>
+      </nav>
+      <p>&copy; 2026 AEGON Grocery Technologies Pvt. Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

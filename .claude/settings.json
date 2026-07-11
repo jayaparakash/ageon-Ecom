@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python wire_home_quickview.py)"
+    ]
+  }
+}

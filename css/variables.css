@@ -1,0 +1,244 @@
+/* ==========================================================================
+   AEGON DESIGN SYSTEM — CSS CUSTOM PROPERTIES
+   Fresh Groceries Delivered in Minutes.
+   ========================================================================== */
+
+:root {
+
+  /* ---------- Brand Colors ---------- */
+  --color-primary-h: 152;
+  --color-primary: hsl(152, 68%, 42%);
+  --color-primary-dark: hsl(152, 68%, 32%);
+  --color-primary-light: hsl(152, 68%, 92%);
+  --color-secondary: hsl(258, 90%, 66%);
+  --color-secondary-dark: hsl(258, 90%, 52%);
+  --color-accent: hsl(28, 96%, 58%);
+  --color-accent-light: hsl(28, 96%, 92%);
+
+  /* ---------- Semantic Colors ---------- */
+  --color-danger: hsl(4, 86%, 58%);
+  --color-danger-light: hsl(4, 86%, 95%);
+  --color-warning: hsl(42, 96%, 55%);
+  --color-warning-light: hsl(42, 96%, 93%);
+  --color-success: hsl(152, 68%, 42%);
+  --color-success-light: hsl(152, 68%, 93%);
+  --color-info: hsl(206, 90%, 56%);
+  --color-info-light: hsl(206, 90%, 94%);
+
+  /* ---------- Neutral Palette ---------- */
+  --color-white: #ffffff;
+  --color-black: #0a0e0c;
+  --gray-50: #f7f9f8;
+  --gray-100: #eef2f0;
+  --gray-200: #dfe6e2;
+  --gray-300: #c3cec8;
+  --gray-400: #93a49c;
+  --gray-500: #667b71;
+  --gray-600: #4b5f56;
+  --gray-700: #384944;
+  --gray-800: #263330;
+  --gray-900: #161e1c;
+
+  /* ---------- Backgrounds ---------- */
+  --bg-body: var(--gray-50);
+  --bg-surface: var(--color-white);
+  --bg-card: var(--color-white);
+  --bg-elevated: var(--color-white);
+  --bg-muted: var(--gray-100);
+  --bg-inverse: var(--gray-900);
+  --bg-glass: hsla(0, 0%, 100%, 0.6);
+  --bg-glass-strong: hsla(0, 0%, 100%, 0.82);
+  --bg-overlay: hsla(160, 30%, 8%, 0.55);
+
+  /* ---------- Text Colors ---------- */
+  --text-primary: var(--gray-900);
+  --text-secondary: var(--gray-600);
+  --text-muted: var(--gray-500);
+  --text-inverse: var(--color-white);
+  --text-on-primary: var(--color-white);
+  --text-link: var(--color-primary-dark);
+
+  /* ---------- Border Colors ---------- */
+  --border-color: var(--gray-200);
+  --border-color-strong: var(--gray-300);
+  --border-glass: hsla(0, 0%, 100%, 0.35);
+
+  /* ---------- Shadow Colors ---------- */
+  --shadow-color: 160 30% 10%;
+  --shadow-xs: 0 1px 2px hsl(var(--shadow-color) / 0.06);
+  --shadow-sm: 0 2px 6px hsl(var(--shadow-color) / 0.08);
+  --shadow-md: 0 8px 24px hsl(var(--shadow-color) / 0.10);
+  --shadow-lg: 0 16px 40px hsl(var(--shadow-color) / 0.14);
+  --shadow-xl: 0 24px 64px hsl(var(--shadow-color) / 0.18);
+  --shadow-glow-primary: 0 0 0 1px hsl(152 68% 42% / 0.25), 0 8px 30px hsl(152 68% 42% / 0.35);
+  --shadow-glow-accent: 0 0 0 1px hsl(28 96% 58% / 0.25), 0 8px 30px hsl(28 96% 58% / 0.35);
+  --shadow-inset: inset 0 1px 2px hsl(var(--shadow-color) / 0.12);
+
+  /* ---------- Gradients ---------- */
+  --gradient-primary: linear-gradient(135deg, hsl(152, 68%, 46%) 0%, hsl(168, 76%, 40%) 100%);
+  --gradient-secondary: linear-gradient(135deg, hsl(258, 90%, 66%) 0%, hsl(280, 85%, 62%) 100%);
+  --gradient-accent: linear-gradient(135deg, hsl(28, 96%, 60%) 0%, hsl(8, 90%, 60%) 100%);
+  --gradient-hero: radial-gradient(circle at 20% 20%, hsl(152 68% 46% / 0.35), transparent 45%),
+                    radial-gradient(circle at 85% 15%, hsl(28 96% 60% / 0.30), transparent 40%),
+                    radial-gradient(circle at 60% 90%, hsl(258 90% 66% / 0.25), transparent 45%),
+                    linear-gradient(160deg, hsl(160 45% 12%) 0%, hsl(168 55% 8%) 60%, hsl(150 40% 6%) 100%);
+  --gradient-footer: linear-gradient(180deg, hsl(160 40% 9%) 0%, hsl(160 45% 5%) 100%);
+  --gradient-card-sheen: linear-gradient(120deg, hsla(0,0%,100%,0.5) 0%, hsla(0,0%,100%,0) 40%);
+  --gradient-overlay: linear-gradient(180deg, hsla(160,30%,6%,0) 0%, hsla(160,30%,6%,0.75) 100%);
+  --gradient-border: linear-gradient(135deg, hsl(152 68% 46%), hsl(258 90% 66%), hsl(28 96% 60%));
+  --gradient-conic-loader: conic-gradient(from 0deg, hsl(152 68% 46%), hsl(258 90% 66%), hsl(28 96% 60%), hsl(152 68% 46%));
+  --gradient-text: linear-gradient(135deg, hsl(152 68% 42%) 0%, hsl(258 90% 60%) 100%);
+
+  /* ---------- Buttons ---------- */
+  --btn-primary-bg: var(--gradient-primary);
+  --btn-primary-text: var(--color-white);
+  --btn-secondary-bg: var(--color-white);
+  --btn-secondary-text: var(--color-primary-dark);
+  --btn-secondary-border: var(--color-primary);
+  --btn-ghost-text: var(--gray-800);
+  --btn-hover-lift: -3px;
+
+  /* ---------- Fonts ---------- */
+  --font-display: 'Clash Display', 'Poppins', 'Segoe UI', sans-serif;
+  --font-body: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 1.875rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: 2.75rem;
+  --fs-5xl: 3.5rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --lh-tight: 1.15;
+  --lh-snug: 1.35;
+  --lh-normal: 1.6;
+  --lh-loose: 1.85;
+
+  --ls-tight: -0.02em;
+  --ls-normal: 0;
+  --ls-wide: 0.06em;
+  --ls-wider: 0.12em;
+
+  /* ---------- Spacing Scale ---------- */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4.5rem;
+  --space-3xl: 6rem;
+  --space-4xl: 8rem;
+
+  /* ---------- Radius ---------- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 999px;
+
+  /* ---------- Layout ---------- */
+  --container-width: 1280px;
+  --container-narrow: 880px;
+  --container-padding: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 76px;
+  --header-height-scrolled: 64px;
+
+  /* ---------- Transitions ---------- */
+  --transition-fast: 150ms;
+  --transition-base: 280ms;
+  --transition-slow: 480ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out-smooth: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ---------- Z-Index Scale ---------- */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* ---------- Glass Effect ---------- */
+  --glass-blur: 18px;
+  --glass-saturate: 180%;
+}
+
+/* ==========================================================================
+   DARK THEME — auto (prefers-color-scheme) + manual override [data-theme]
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-body: var(--gray-900);
+    --bg-surface: var(--gray-800);
+    --bg-card: hsl(160, 22%, 12%);
+    --bg-elevated: hsl(160, 20%, 14%);
+    --bg-muted: hsl(160, 18%, 16%);
+    --bg-inverse: var(--gray-50);
+    --bg-glass: hsla(160, 30%, 12%, 0.55);
+    --bg-glass-strong: hsla(160, 25%, 10%, 0.78);
+    --bg-overlay: hsla(160, 40%, 3%, 0.65);
+
+    --text-primary: var(--gray-50);
+    --text-secondary: var(--gray-300);
+    --text-muted: var(--gray-400);
+    --text-inverse: var(--gray-900);
+    --text-link: hsl(152, 68%, 62%);
+
+    --border-color: hsl(160, 15%, 22%);
+    --border-color-strong: hsl(160, 15%, 30%);
+    --border-glass: hsla(0, 0%, 100%, 0.08);
+
+    --shadow-color: 160 60% 2%;
+    --shadow-xs: 0 1px 2px hsl(var(--shadow-color) / 0.4);
+    --shadow-sm: 0 2px 8px hsl(var(--shadow-color) / 0.45);
+    --shadow-md: 0 8px 28px hsl(var(--shadow-color) / 0.5);
+    --shadow-lg: 0 18px 48px hsl(var(--shadow-color) / 0.55);
+    --shadow-xl: 0 28px 72px hsl(var(--shadow-color) / 0.6);
+
+    --btn-secondary-bg: hsl(160, 20%, 14%);
+    --btn-ghost-text: var(--gray-200);
+  }
+}
+
+[data-theme='dark'] {
+  --bg-body: var(--gray-900);
+  --bg-surface: var(--gray-800);
+  --bg-card: hsl(160, 22%, 12%);
+  --bg-elevated: hsl(160, 20%, 14%);
+  --bg-muted: hsl(160, 18%, 16%);
+  --bg-inverse: var(--gray-50);
+  --bg-glass: hsla(160, 30%, 12%, 0.55);
+  --bg-glass-strong: hsla(160, 25%, 10%, 0.78);
+  --bg-overlay: hsla(160, 40%, 3%, 0.65);
+
+  --text-primary: var(--gray-50);
+  --text-secondary: var(--gray-300);
+  --text-muted: var(--gray-400);
+  --text-inverse: var(--gray-900);
+  --text-link: hsl(152, 68%, 62%);
+
+  --border-color: hsl(160, 15%, 22%);
+  --border-color-strong: hsl(160, 15%, 30%);
+  --border-glass: hsla(0, 0%, 100%, 0.08);
+
+  --btn-secondary-bg: hsl(160, 20%, 14%);
+  --btn-ghost-text: var(--gray-200);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+}
